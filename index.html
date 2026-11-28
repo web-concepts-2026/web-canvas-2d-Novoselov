@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Canvas 2D</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="toolbar">
+        <button id="drawBtn">D</button>
+        <button id="eraseBtn">E</button>
+        <button id="stampBtn">S</button>
+        <button id="undoBtn">↺</button>
+        <button id="clearBtn">C</button>
+
+        <label for="sizeInput">Size</label>
+        <input type="range" id="sizeInput" min="1" max="50" value="5">
+
+        <label for="colorInput">Color</label>
+        <input type="color" id="colorInput" value="#000000">
+    </div>
+
+    <canvas id="canvas" width="800" height="500"></canvas>
+
+    <script src="script.js"></script>
+</body>
+</html>
